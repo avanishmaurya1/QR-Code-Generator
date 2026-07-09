@@ -1,0 +1,66 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QR Code Generator</title>
+    <!-- CSS file link -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- QR Code Library Script -->
+    <script src="https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.min.js"></script>
+</head>
+<body>
+
+    <div class="container">
+        <!-- LEFT PANEL -->
+        <div class="left-panel">
+            <h2>QR Code<br>Generator</h2>
+            <input type="text" placeholder="Enter text or URL" id="qrText">
+            <button onclick="generateQR()">Generate QR Code</button>
+        </div>
+
+        <!-- RIGHT PANEL -->
+        <div class="qr-area"> 
+            
+            <div id="imgBox" class="qr-code"></div>
+            
+          
+            <button id="downloadBtn">
+                <i class="fas fa-download"></i> Download QR Code
+            </button>
+        </div>
+    </div>
+
+    <!-- JS file link -->
+    <script src="script.js"></script>
+   
+    <footer class="main-footer">
+        <div class="footer-container">
+            <p class="copyright-text">
+                &copy; 2026 QR Code Generator | Developed by <span class="dev-name">Avanish Maurya</span>
+            </p>
+            
+            <div class="developer-connect">
+                <span class="connect-title">Connect to Developer</span>
+                <div class="social-links-grid">
+                    <a href="https://linkedin.com/in/avanishmaurya1" target="_blank" class="link-item linkedin">
+                        <i class="fab fa-linkedin-in"></i> LinkedIn
+                    </a>
+                    <a href="https://github.com/avanishmaurya1" target="_blank" class="link-item github">
+                        <i class="fab fa-github"></i> GitHub
+                    </a>
+                    <a href="mailto:your.avanishmaurya210@gmail.com" class="link-item email">
+                        <i class="fas fa-envelope"></i> Email
+                    </a>
+                    <a href="https://instagram.com/avanish.maurya_47" target="_blank" class="link-item instagram">
+                        <i class="fab fa-instagram"></i> Instagram
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
