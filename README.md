@@ -4,9 +4,9 @@ A simple and responsive QR Code Generator built using **HTML, CSS, and JavaScrip
 
 ---
 
-## 🚀 Live Demo
+🔗  ## 🚀 Live Demo
 
-🔗 **Coming Soon** *(Update after Vercel deployment)*
+🔗 https://qr-code-generator-virid-omega.vercel.app/
 
 ---
 
@@ -56,7 +56,7 @@ QR-Code-Generator/
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/your-username/QR-Code-Generator.git
+   git clone https://github.com/avanishmaurya1/QR-Code-Generator.git
    ```
 
 2. Open the project folder.
@@ -75,6 +75,13 @@ QR-Code-Generator/
 * AI Enthusiast
 
 ---
+
+## 👨‍💻 Connect to developer
+
+**Avanish Maurya**
+
+- GitHub: https://github.com/avanishmaurya1
+- LinkedIn: https://www.linkedin.com/in/avanishmaurya1/
 
 ## ⭐ Support
 
